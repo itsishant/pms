@@ -1,3 +1,5 @@
+import dotenv from "dotenv";
+dotenv.config();
 import { WebSocketServer } from "ws";
 import { db } from "@repo/db/client";
 
